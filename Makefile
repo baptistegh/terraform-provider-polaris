@@ -12,7 +12,7 @@ POLARIS_REALM         ?= POLARIS
 GOLANGCI_LINT_VERSION ?= v2.15.0
 
 # renovate: datasource=docker depName=openapitools/openapi-generator-cli
-OPENAPI_GENERATOR_VERSION ?= v7.27.0
+OPENAPI_GENERATOR_VERSION ?= v7.28.0
 CLIENT_DIR := pkg/polarismanagement
 
 # Upstream Polaris release the vendored spec/ files come from. Keep it in line with the
