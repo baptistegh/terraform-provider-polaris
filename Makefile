@@ -9,7 +9,7 @@ POLARIS_CLIENT_SECRET ?= s3cr3t
 POLARIS_REALM         ?= POLARIS
 
 # renovate: datasource=docker depName=golangci/golangci-lint
-GOLANGCI_LINT_VERSION ?= v2.15.0
+GOLANGCI_LINT_VERSION ?= v2.16.0
 
 # renovate: datasource=docker depName=openapitools/openapi-generator-cli
 OPENAPI_GENERATOR_VERSION ?= v7.27.0
