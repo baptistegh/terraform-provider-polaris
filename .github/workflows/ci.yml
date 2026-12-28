@@ -29,7 +29,7 @@ jobs:
       # Unit tests only: acceptance tests (TestAcc*) skip themselves without TF_ACC
       # and run in the "Acceptance Tests" job below.
       - name: Lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           # renovate: datasource=docker depName=golangci/golangci-lint
           version: v2.16.0
