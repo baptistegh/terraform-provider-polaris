@@ -1,6 +1,6 @@
 services:
   polaris:
-    image: apache/polaris:1.9.0
+    image: apache/polaris:1.10.0
     ports:
       - "8181:8181"  # REST API
       - "8182:8182"  # health + metrics
